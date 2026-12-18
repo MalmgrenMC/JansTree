@@ -1,576 +1,588 @@
-<?
-    require_once('../../includes/header.php');
-?>
-<html>
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<title>1820 Kentucky Census</title>
-<?head()?>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1820 Kentucky Census – JansTree</title>
+<link rel="stylesheet" href="/janstree.css">
+<script src="/script/analytics.js"></script>
 </head>
-
-<body class="subnav">
-    <?header_page('isaacs')?>
-    <?header_crumb('isaacs','CENSUS DATA')?>
-
+<body class="family-isaacs">
+<!-- site-header:start (shared menu; keep in sync across pages) -->
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="/">JansTree</a>
+    <nav class="families" aria-label="Families"><a href="/isaacs/" aria-current="true">Isaacs</a><a href="/allen/">Allen</a></nav>
+  </div>
+  <nav class="section-nav" aria-label="Isaacs sections">
+    <ul>
+      <li><a href="/isaacs/">Overview</a></li>
+      <li><a href="/isaacs/census/" aria-current="page">Census Data</a></li>
+      <li><a href="/isaacs/civilwar/">Civil War</a></li>
+      <li><a href="/isaacs/biographies/">Biographies</a></li>
+      <li><a href="/isaacs/vitalrecords/">Vital Records</a></li>
+    </ul>
+  </nav>
+</header>
+<!-- site-header:end -->
+<main>
 <h1>Isaacs and Related Families in the 1820 Kentucky Census</h1>
-<p>The 1820 census introduced a separate category for free                                             white males
-between the ages of 16 to 18. This category duplicated the information in
-the 16-26 category. There was no corresponding 16-18 category for females
-in the household.</p>
-
-<table class="recordstable">
-  <tr class="alt">
-    <th>Name</th>
-    <th>County&nbsp;and&nbsp;page</th>
-    <th>Gender</th>
-    <th>0-10</th>
-    <th>10-16</th>
-    <th>16-18</th>
-    <th>16-26</th>
-    <th>26-45</th>
-    <th>45+</th>
-  </tr>
-  <tr>
-    <td rowspan="2">Sam'l Isaacks</td>
-    <td rowspan="2">Adair, 28</td>
-    <td>Males</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr>
-    <td>Females</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-    <td>XXX</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr class="alt">
-    <td rowspan="2">Ann Isaacs</td>
-    <td rowspan="2">Adair, 30</td>
-    <td>Males</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr class="alt">
-    <td>Females</td>
-    <td>&nbsp;</td>
-    <td>?</td>
-    <td>XXX</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-  </tr>
-  <tr>
-    <td rowspan="2">Jacob Isaacs</td>
-    <td rowspan="2">Adair, 62</td>
-    <td>Males</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-  </tr>
-  <tr>
-    <td>Females</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>XXX</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr class="alt">
-    <td rowspan="2">Elisha Harrison</td>
-    <td rowspan="2">Clay, 129</td>
-    <td>Males</td>
-    <td>2</td>
-    <td>2</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr class="alt">
-    <td>Females</td>
-    <td>3</td>
-    <td>&nbsp;</td>
-    <td>XXX</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr>
-    <td rowspan="2">Isaac Harrison</td>
-    <td rowspan="2">Clay, 129</td>
-    <td>Males</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>2</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr>
-    <td>Females</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-    <td>XXX</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr class="alt">
-    <td rowspan="2"><a href="/isaacs/biographies/LinkGodfreyKeziah.htm">Godfrey Isaacs Jr.</a></td>
-    <td rowspan="2">Clay, 129</td>
-    <td>Males</td>
-    <td>4</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr class="alt">
-    <td>Females</td>
-    <td>2</td>
-    <td>&nbsp;</td>
-    <td>XXX</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr>
-    <td rowspan="2"><a href="/isaacs/biographies/LinkGodfreyKeziah.htm">Godfrey Isaacs Jr.</a></td>
-    <td rowspan="2">Clay, 130</td>
-    <td>Males</td>
-    <td>3</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr>
-    <td>Females</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-    <td>XXX</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr class="alt">
-    <td rowspan="2"><a href="/isaacs/biographies/LinkSamuelNancy.htm">Sam'l Isaacs</a></td>
-    <td rowspan="2">Clay, 132</td>
-    <td>Males</td>
-    <td>1</td>
-    <td>2</td>
-    <td>&nbsp;</td>
-    <td>3</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-  </tr>
-  <tr class="alt">
-    <td>Females</td>
-    <td>3</td>
-    <td>&nbsp;</td>
-    <td>XXX</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-  </tr>
-  <tr>
-    <td rowspan="2"><a href="/isaacs/biographies/LinkGodfreyBetsy.htm">Godfrey Isaacs</a></td>
-    <td rowspan="2">Estill, 53</td>
-    <td>Males</td>
-    <td>3</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr>
-    <td>Females</td>
-    <td>4</td>
-    <td>&nbsp;</td>
-    <td>XXX</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr class="alt">
-    <td rowspan="2"><a href="/isaacs/biographies/LinkCarterLax.htm">Carter Lax</a></td>
-    <td rowspan="2">Estill, 50</td>
-    <td>Males</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr class="alt">
-    <td>Females</td>
-    <td>3</td>
-    <td>&nbsp;</td>
-    <td>XXX</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr>
-    <td rowspan="2">Patrick Johnson</td>
-    <td rowspan="2">Floyd, 43</td>
-    <td>Males</td>
-    <td>2</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr>
-    <td>Females</td>
-    <td>3</td>
-    <td>&nbsp;</td>
-    <td>XXX</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr class="alt">
-    <td rowspan="2"><a href="/isaacs/biographies/LinkWmIsaacs.htm">William Isaacs</a></td>
-    <td rowspan="2">Floyd, 43</td>
-    <td>Males</td>
-    <td>2</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr class="alt">
-    <td>Females</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-    <td>XXX</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr>
-    <td rowspan="2">Jesse Isaacs</td>
-    <td rowspan="2">Hart, 161</td>
-    <td>Males</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr>
-    <td>Females</td>
-    <td>2</td>
-    <td>&nbsp;</td>
-    <td>XXX</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr class="alt">
-    <td rowspan="2">Samuel Isaacs</td>
-    <td rowspan="2">Hart, 161</td>
-    <td>Males</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-  </tr>
-  <tr class="alt">
-    <td>Females</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>XXX</td>
-    <td>1</td>
-    <td>1</td>
-    <td>1</td>
-  </tr>
-  <tr>
-    <td rowspan="2">Martin Gentry Sr.</td>
-    <td rowspan="2">Madison, 90</td>
-    <td>Males</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-  </tr>
-  <tr>
-    <td>Females</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>XXX</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-  </tr>
-  <tr class="alt">
-    <td rowspan="2"><a href="/isaacs/biographies/LinkFrederickClemons.htm">Frederick Clemmons</a></td>
-    <td rowspan="2">Madison, 134</td>
-    <td>Males</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-  </tr>
-  <tr class="alt">
-    <td>Females</td>
-    <td>3</td>
-    <td>&nbsp;</td>
-    <td>XXX</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr>
-    <td rowspan="2"><a href="/isaacs/biographies/LinkJohnHunter.htm">John Hunter</a></td>
-    <td rowspan="2">Madison, 134</td>
-    <td>Males</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-  </tr>
-  <tr>
-    <td>Females</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-    <td>XXX</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-  </tr>
-  <tr class="alt">
-    <td rowspan="2">John Hunter</td>
-    <td rowspan="2">Madison, 134</td>
-    <td>Males</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr class="alt">
-    <td>Females</td>
-    <td>2</td>
-    <td>&nbsp;</td>
-    <td>XXX</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr>
-    <td rowspan="2">James Jennett</td>
-    <td rowspan="2">Madison, 134</td>
-    <td>Males</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-  </tr>
-  <tr>
-    <td>Females</td>
-    <td>1</td>
-    <td>1</td>
-    <td>XXX</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-  </tr>
-  <tr class="alt">
-    <td rowspan="2"><a href="/isaacs/biographies/LinkHumphreyJones.htm">Humphrey Jones</a></td>
-    <td rowspan="2">Madison, 156</td>
-    <td>Males</td>
-    <td>3</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-  </tr>
-  <tr class="alt">
-    <td>Females</td>
-    <td>&nbsp;</td>
-    <td>3</td>
-    <td>XXX</td>
-    <td>1</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr>
-    <td rowspan="2">Sutten Isaach</td>
-    <td rowspan="2">Mason, 77</td>
-    <td>Males</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr>
-    <td>Females</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-    <td>XXX</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr class="alt">
-    <td rowspan="2">William Y. Isaacs</td>
-    <td rowspan="2">Pulaski, 49</td>
-    <td>Males</td>
-    <td>3</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-  </tr>
-  <tr class="alt">
-    <td>Females</td>
-    <td>2</td>
-    <td>1</td>
-    <td>XXX</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr>
-    <td rowspan="2">Jesse Isaacks</td>
-    <td rowspan="2">Shelby, 115</td>
-    <td>Males</td>
-    <td>2</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr>
-    <td>Females</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>XXX</td>
-    <td>1</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr class="alt">
-    <td rowspan="2">Elisha Isaacks</td>
-    <td rowspan="2">Washington, 25</td>
-    <td>Males</td>
-    <td>2</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr class="alt">
-    <td>Females</td>
-    <td>2</td>
-    <td>&nbsp;</td>
-    <td>XXX</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr>
-    <td rowspan="2">John Isaacks Jr.</td>
-    <td rowspan="2">Washington, 22</td>
-    <td>Males</td>
-    <td>2</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr>
-    <td>Females</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-    <td>XXX</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr class="alt">
-    <td rowspan="2">John Isaacks Sr.</td>
-    <td rowspan="2">Washington, 25</td>
-    <td>Males</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>2</td>
-    <td>3</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-  </tr>
-  <tr class="alt">
-    <td>Females</td>
-    <td>4</td>
-    <td>&nbsp;</td>
-    <td>XXX</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr>
-    <td rowspan="2">Gabrial Isaacs</td>
-    <td rowspan="2">Whitney, 118</td>
-    <td>Males</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-  </tr>
-  <tr>
-    <td>Females</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-    <td>XXX</td>
-    <td>1</td>
-    <td>&nbsp;</td>
-    <td>&nbsp;</td>
-  </tr>
+<p>The 1820 census introduced a separate category for free white males between the ages of 16 to 18. This category duplicated the information in the 16-26 category. There was no corresponding 16-18 category for females in the household.</p>
+<div class="table-wrap"><table>
+<tr>
+<th>Name</th>
+<th>County and page</th>
+<th>Gender</th>
+<th>0-10</th>
+<th>10-16</th>
+<th>16-18</th>
+<th>16-26</th>
+<th>26-45</th>
+<th>45+</th>
+</tr>
+<tr>
+<td rowspan="2">Sam'l Isaacks</td>
+<td rowspan="2">Adair, 28</td>
+<td>Males</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>Females</td>
+<td>1</td>
+<td></td>
+<td>XXX</td>
+<td>1</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td rowspan="2">Ann Isaacs</td>
+<td rowspan="2">Adair, 30</td>
+<td>Males</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Females</td>
+<td></td>
+<td>?</td>
+<td>XXX</td>
+<td>1</td>
+<td></td>
+<td>1</td>
+</tr>
+<tr>
+<td rowspan="2">Jacob Isaacs</td>
+<td rowspan="2">Adair, 62</td>
+<td>Males</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+</tr>
+<tr>
+<td>Females</td>
+<td></td>
+<td></td>
+<td>XXX</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td rowspan="2">Elisha Harrison</td>
+<td rowspan="2">Clay, 129</td>
+<td>Males</td>
+<td>2</td>
+<td>2</td>
+<td></td>
+<td></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>Females</td>
+<td>3</td>
+<td></td>
+<td>XXX</td>
+<td></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td rowspan="2">Isaac Harrison</td>
+<td rowspan="2">Clay, 129</td>
+<td>Males</td>
+<td></td>
+<td></td>
+<td></td>
+<td>2</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Females</td>
+<td>1</td>
+<td></td>
+<td>XXX</td>
+<td></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td rowspan="2"><a href="/isaacs/biographies/LinkGodfreyKeziah.htm">Godfrey Isaacs Jr.</a></td>
+<td rowspan="2">Clay, 129</td>
+<td>Males</td>
+<td>4</td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>Females</td>
+<td>2</td>
+<td></td>
+<td>XXX</td>
+<td></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td rowspan="2"><a href="/isaacs/biographies/LinkGodfreyKeziah.htm">Godfrey Isaacs Jr.</a></td>
+<td rowspan="2">Clay, 130</td>
+<td>Males</td>
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>Females</td>
+<td>1</td>
+<td></td>
+<td>XXX</td>
+<td></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td rowspan="2"><a href="/isaacs/biographies/LinkSamuelNancy.htm">Sam'l Isaacs</a></td>
+<td rowspan="2">Clay, 132</td>
+<td>Males</td>
+<td>1</td>
+<td>2</td>
+<td></td>
+<td>3</td>
+<td></td>
+<td>1</td>
+</tr>
+<tr>
+<td>Females</td>
+<td>3</td>
+<td></td>
+<td>XXX</td>
+<td>1</td>
+<td></td>
+<td>1</td>
+</tr>
+<tr>
+<td rowspan="2"><a href="/isaacs/biographies/LinkGodfreyBetsy.htm">Godfrey Isaacs</a></td>
+<td rowspan="2">Estill, 53</td>
+<td>Males</td>
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>Females</td>
+<td>4</td>
+<td></td>
+<td>XXX</td>
+<td>1</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td rowspan="2"><a href="/isaacs/biographies/LinkCarterLax.htm">Carter Lax</a></td>
+<td rowspan="2">Estill, 50</td>
+<td>Males</td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Females</td>
+<td>3</td>
+<td></td>
+<td>XXX</td>
+<td>1</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td rowspan="2">Patrick Johnson</td>
+<td rowspan="2">Floyd, 43</td>
+<td>Males</td>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>Females</td>
+<td>3</td>
+<td></td>
+<td>XXX</td>
+<td></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td rowspan="2"><a href="/isaacs/biographies/LinkWmIsaacs.htm">William Isaacs</a></td>
+<td rowspan="2">Floyd, 43</td>
+<td>Males</td>
+<td>2</td>
+<td></td>
+<td></td>
+<td>1</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Females</td>
+<td>1</td>
+<td></td>
+<td>XXX</td>
+<td></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td rowspan="2">Jesse Isaacs</td>
+<td rowspan="2">Hart, 161</td>
+<td>Males</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td>1</td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>Females</td>
+<td>2</td>
+<td></td>
+<td>XXX</td>
+<td>1</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td rowspan="2">Samuel Isaacs</td>
+<td rowspan="2">Hart, 161</td>
+<td>Males</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+</tr>
+<tr>
+<td>Females</td>
+<td></td>
+<td></td>
+<td>XXX</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td rowspan="2">Martin Gentry Sr.</td>
+<td rowspan="2">Madison, 90</td>
+<td>Males</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+</tr>
+<tr>
+<td>Females</td>
+<td></td>
+<td></td>
+<td>XXX</td>
+<td></td>
+<td></td>
+<td>1</td>
+</tr>
+<tr>
+<td rowspan="2"><a href="/isaacs/biographies/LinkFrederickClemons.htm">Frederick Clemmons</a></td>
+<td rowspan="2">Madison, 134</td>
+<td>Males</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+</tr>
+<tr>
+<td>Females</td>
+<td>3</td>
+<td></td>
+<td>XXX</td>
+<td></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td rowspan="2"><a href="/isaacs/biographies/LinkJohnHunter.htm">John Hunter</a></td>
+<td rowspan="2">Madison, 134</td>
+<td>Males</td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td></td>
+<td>1</td>
+</tr>
+<tr>
+<td>Females</td>
+<td>1</td>
+<td></td>
+<td>XXX</td>
+<td></td>
+<td></td>
+<td>1</td>
+</tr>
+<tr>
+<td rowspan="2">John Hunter</td>
+<td rowspan="2">Madison, 134</td>
+<td>Males</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>Females</td>
+<td>2</td>
+<td></td>
+<td>XXX</td>
+<td></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td rowspan="2">James Jennett</td>
+<td rowspan="2">Madison, 134</td>
+<td>Males</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+</tr>
+<tr>
+<td>Females</td>
+<td>1</td>
+<td>1</td>
+<td>XXX</td>
+<td></td>
+<td></td>
+<td>1</td>
+</tr>
+<tr>
+<td rowspan="2"><a href="/isaacs/biographies/LinkHumphreyJones.htm">Humphrey Jones</a></td>
+<td rowspan="2">Madison, 156</td>
+<td>Males</td>
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+</tr>
+<tr>
+<td>Females</td>
+<td></td>
+<td>3</td>
+<td>XXX</td>
+<td>1</td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td rowspan="2">Sutten Isaach</td>
+<td rowspan="2">Mason, 77</td>
+<td>Males</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>Females</td>
+<td>1</td>
+<td></td>
+<td>XXX</td>
+<td>1</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td rowspan="2">William Y. Isaacs</td>
+<td rowspan="2">Pulaski, 49</td>
+<td>Males</td>
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+</tr>
+<tr>
+<td>Females</td>
+<td>2</td>
+<td>1</td>
+<td>XXX</td>
+<td></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td rowspan="2">Jesse Isaacks</td>
+<td rowspan="2">Shelby, 115</td>
+<td>Males</td>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>Females</td>
+<td></td>
+<td></td>
+<td>XXX</td>
+<td>1</td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td rowspan="2">Elisha Isaacks</td>
+<td rowspan="2">Washington, 25</td>
+<td>Males</td>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>Females</td>
+<td>2</td>
+<td></td>
+<td>XXX</td>
+<td></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td rowspan="2">John Isaacks Jr.</td>
+<td rowspan="2">Washington, 22</td>
+<td>Males</td>
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>Females</td>
+<td>1</td>
+<td></td>
+<td>XXX</td>
+<td></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td rowspan="2">John Isaacks Sr.</td>
+<td rowspan="2">Washington, 25</td>
+<td>Males</td>
+<td></td>
+<td></td>
+<td>2</td>
+<td>3</td>
+<td></td>
+<td>1</td>
+</tr>
+<tr>
+<td>Females</td>
+<td>4</td>
+<td></td>
+<td>XXX</td>
+<td></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td rowspan="2">Gabrial Isaacs</td>
+<td rowspan="2">Whitney, 118</td>
+<td>Males</td>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>Females</td>
+<td></td>
+<td></td>
+<td>XXX</td>
+<td>1</td>
+<td></td>
+<td></td>
+</tr>
 </table>
+</div>
+</main>
+<footer class="site-footer"><p>JansTree &middot; Isaacs and Allen family genealogy</p></footer>
 </body>
-
 </html>
