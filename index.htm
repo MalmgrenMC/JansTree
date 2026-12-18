@@ -1,28 +1,31 @@
-<?
-    require_once('includes/header.php');
-?>
-<html>
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta name="GENERATOR" content="Microsoft FrontPage 4.0">
-<title>JansTree - Isaacs Genealogy and Allen Genealogy</title>
-<?head()?>
-<style>
-    td a { text-decoration: none; color: #363F45; }
-    td { text-align: center; font-size: 26px; padding: 10px 30px; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JansTree – Isaacs Genealogy and Allen Genealogy</title>
+<link rel="stylesheet" href="/janstree.css">
+<script src="/script/analytics.js"></script>
 </head>
-
 <body>
-    <?header_page('')?>
-    <?header_crumb('', '')?>
-    <center>
-        <table>
-            <tr>
-                <td><a href="/isaacs/"><img src="images/Isaacs.gif"></a><br /><a href="/isaacs/">Isaacs</a></td>
-                <td><a href="/allen/"><img src="images/Allen.gif"></a><br /><a href="/allen/">Allen</a></td>
-            </tr>
-        </table>
-    </center>
+<!-- site-header:start (shared menu; keep in sync across pages) -->
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="/">JansTree</a>
+    <nav class="families" aria-label="Families"><a href="/isaacs/">Isaacs</a><a href="/allen/">Allen</a></nav>
+  </div>
+</header>
+<!-- site-header:end -->
+<main>
+<div class="home-intro">
+<h1>JansTree</h1>
+<p>Isaacs genealogy and Allen genealogy</p>
+</div>
+<div class="family-cards">
+<a class="family-card isaacs" href="/isaacs/"><img src="/images/Isaacs.gif" alt="Portrait from the Isaacs family"><span class="label"><strong>Isaacs</strong><span class="sub">Isaacs and related families of Kentucky</span></span></a>
+<a class="family-card allen" href="/allen/"><img src="/images/Allen.gif" alt="Portrait from the Allen family"><span class="label"><strong>Allen</strong><span class="sub">Allens of Buckingham and Hertfordshire, England</span></span></a>
+</div>
+</main>
+<footer class="site-footer"><p>JansTree &middot; Isaacs and Allen family genealogy</p></footer>
 </body>
 </html>

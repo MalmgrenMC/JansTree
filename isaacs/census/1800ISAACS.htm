@@ -1,20 +1,36 @@
-<?
-    require_once('../../includes/header.php');
-?>
-<html>
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<title>1800 Kentucky Census</title>
-<?head()?>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1800 Kentucky Census – JansTree</title>
+<link rel="stylesheet" href="/janstree.css">
+<script src="/script/analytics.js"></script>
 </head>
-
-<body class="subnav">
-    <?header_page('isaacs')?>
-    <?header_crumb('isaacs','CENSUS DATA')?>
-    <h1>Isaacs and Related Families in the 1800 Kentucky Tax Records</h1>
-    <p>John Isaacs - Lincoln County, August 16th, 1800 (Tax Date)</p>
-    <p>William Isaacs&nbsp; - Warren County, January 1800 (Tax Date)</p>
-    <p>Samuel Isaac, Barren County, September 10th, 1800 (Tax Date)</p>
+<body class="family-isaacs">
+<!-- site-header:start (shared menu; keep in sync across pages) -->
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="/">JansTree</a>
+    <nav class="families" aria-label="Families"><a href="/isaacs/" aria-current="true">Isaacs</a><a href="/allen/">Allen</a></nav>
+  </div>
+  <nav class="section-nav" aria-label="Isaacs sections">
+    <ul>
+      <li><a href="/isaacs/">Overview</a></li>
+      <li><a href="/isaacs/census/" aria-current="page">Census Data</a></li>
+      <li><a href="/isaacs/civilwar/">Civil War</a></li>
+      <li><a href="/isaacs/biographies/">Biographies</a></li>
+      <li><a href="/isaacs/vitalrecords/">Vital Records</a></li>
+    </ul>
+  </nav>
+</header>
+<!-- site-header:end -->
+<main>
+<h1>Isaacs and Related Families in the 1800 Kentucky Tax Records</h1>
+<p>John Isaacs - Lincoln County, August 16th, 1800 (Tax Date)</p>
+<p>William Isaacs - Warren County, January 1800 (Tax Date)</p>
+<p>Samuel Isaac, Barren County, September 10th, 1800 (Tax Date)</p>
+</main>
+<footer class="site-footer"><p>JansTree &middot; Isaacs and Allen family genealogy</p></footer>
 </body>
-
 </html>

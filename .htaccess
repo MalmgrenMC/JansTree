@@ -1,0 +1,15 @@
+DirectoryIndex index.htm index.html
+
+# No folder listings anywhere on the site.
+Options -Indexes
+
+# Custom "page not found" page.
+ErrorDocument 404 /404.html
+
+# Old bookmarks: the frame-based Allen album, pictures and documents sub-pages
+# are now single gallery pages, and the 404 page was renamed.
+RedirectMatch 301 ^/allen/album/[^/]+\.html$ /allen/album.html
+RedirectMatch 301 ^/allen/pictures/[^/]+\.html$ /allen/pictures.html
+RedirectMatch 301 ^/allen/documents/[^/]+\.html$ /allen/documents.html
+Redirect 301 /404.shtml /404.html
+

@@ -1,53 +1,62 @@
-<?
-    require_once('../../includes/header.php');
-?>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<title>Allens of Buckingham and Hertfordshire England</title>
-<?head()?>
-<script type="text/javascript" src="/script/jquery.prettyPhoto.js"></script>
-<link rel="stylesheet" type="text/css" href="/prettyPhoto.css" /> 
-<script>$(document).ready(function(){
-    $("a[rel^='prettyPhoto']").prettyPhoto({
-        social_tools: ''
-    });
-});</script>
-<style>
-    a img { border: 1px solid #FFB03B; vertical-align: middle; margin: 4px 4px 4px 20px; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Allens of Buckingham and Hertfordshire England – JansTree</title>
+<link rel="stylesheet" href="/janstree.css">
+<script src="/script/analytics.js"></script>
+<script src="/script/lightbox.js" defer></script>
 </head>
-
-<body class="subnav">
-    <?header_page('allen')?>
-    <?header_crumb('allen','CIVIL REGISTRATION')?>
-
+<body class="family-allen">
+<!-- site-header:start (shared menu; keep in sync across pages) -->
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="/">JansTree</a>
+    <nav class="families" aria-label="Families"><a href="/isaacs/">Isaacs</a><a href="/allen/" aria-current="true">Allen</a></nav>
+  </div>
+  <nav class="section-nav" aria-label="Allen sections">
+    <ul>
+      <li><a href="/allen/">Overview</a></li>
+      <li><a href="/allen/album.html">Album</a></li>
+      <li><a href="/allen/civilregistration/" aria-current="page">Civil Registration</a></li>
+      <li><a href="/allen/correspondence/">Correspondence</a></li>
+      <li><a href="/allen/documents.html">Documents</a></li>
+      <li><a href="/allen/pictures.html">Pictures</a></li>
+    </ul>
+  </nav>
+</header>
+<!-- site-header:end -->
+<main>
 <h1>Civil Registration Records</h1>
 <h2>Birth Certificates</h2>
-<a href="images/CD_birth_LilianKate_Allen.jpg" rel="prettyPhoto[pp_gal]"><img src="thumbnails/CD_birth_LilianKate_Allen.jpg" alt="Birth record of Lilian Kate Allen, daughter of David Allen &amp; Ann Deborah Vangbor" width="75">Birth record of Lilian Kate Allen, daughter of David Allen &amp; Ann Deborah Vangbor</a><br />
-<a href="images/CR_birth_EmmaLucy_Baldwin.jpg" rel="prettyPhoto[pp_gal]"><img src="thumbnails/CR_birth_EmmaLucy_Baldwin.jpg" alt="Birth record of Emma Lucy Baldwin, daughter of Carolina Baldwin" width="75">Birth record of Emma Lucy Baldwin, daughter of Carolina Baldwin</a><br />
-<a href="images/CR_birth_MinnieJane_Allen.jpg" rel="prettyPhoto[pp_gal]"><img src="thumbnails/CR_birth_MinnieJane_Allen.jpg" alt="Birth record of Minnie Jane Allen, daughter of George Allen &amp; Ellen Gower" width="75">Birth record of Minnie Jane Allen, daughter of George Allen &amp; Ellen Gower</a><br />
-<a href="images/CR_birth_Elizabeth-Baldwin-daughter-of-Caroline-Baldwin.jpg" rel="prettyPhoto[pp_gal]"><img src="thumbnails/CR_birth_Elizabeth-Baldwin-daughter-of-Caroline-Baldwin.jpg" alt="Birth record of Elizabeth Baldwin daughter of Caroline Baldwin" width="75">Birth record of Elizabeth Baldwin daughter of Caroline Baldwin</a><br />
-<a href="images/CR_Birth-record-of-Ellen-Allen-daughter-of-Job-Allen-and-Mary-Ann-Sharp.jpg" rel="prettyPhoto[pp_gal]"><img src="thumbnails/CR_birth_Elizabeth-Baldwin-daughter-of-Caroline-Baldwin.jpg" alt="Birth record of Ellen Allen daughter of Job Allen and Mary Ann Sharp" width="75">Birth record of Ellen Allen daughter of Job Allen and Mary Ann Sharp</a><br />
-<a href="images/CR_Birth-record-of-Louisa-Baldwin-daughter-of-Henry-Baldwin-and-Jane-Mercer.jpg" rel="prettyPhoto[pp_gal]"><img src="thumbnails/CR_birth_Elizabeth-Baldwin-daughter-of-Caroline-Baldwin.jpg" alt="Birth record of Louisa Baldwin daughter of Henry Baldwin and Jane Mercer" width="75">Birth record of Louisa Baldwin daughter of Henry Baldwin and Jane Mercer</a><br />
-<a href="images/Birth-record-of-Rosa-Allen-daughter-of-Thomas-Adams-and-Ann-Allen.jpg" rel="prettyPhoto[pp_gal]"><img src="thumbnails/Birth-record-of-Rosa-Allen-daughter-of-Thomas-Adams-and-Ann-Allen.jpg" alt="Birth record of Rosa Allen daughter of Thomas Adams and Ann Allen" width="75">Birth record of Rosa Allen daughter of Thomas Adams and Ann Allen</a><br />
-<a href="images/Birth-record-of-William-Allen-son-of-Job-Allen-and-Mary-Ann-Sharp.jpg" rel="prettyPhoto[pp_gal]"><img src="thumbnails/Birth-record-of-William-Allen-son-of-Job-Allen-and-Mary-Ann-Sharp.jpg" alt="Birth record of William Allen son of Job Allen and Mary Ann Sharp" width="75">Birth record of William Allen son of Job Allen and Mary Ann Sharp</a><br />
-
+<a href="images/CD_birth_LilianKate_Allen.jpg" rel="lightbox"><img src="thumbnails/CD_birth_LilianKate_Allen.jpg" alt="Birth record of Lilian Kate Allen, daughter of David Allen &amp; Ann Deborah Vangbor" width="75" loading="lazy">Birth record of Lilian Kate Allen, daughter of David Allen &amp; Ann Deborah Vangbor</a><br>
+<a href="images/CR_birth_EmmaLucy_Baldwin.jpg" rel="lightbox"><img src="thumbnails/CR_birth_EmmaLucy_Baldwin.jpg" alt="Birth record of Emma Lucy Baldwin, daughter of Carolina Baldwin" width="75" loading="lazy">Birth record of Emma Lucy Baldwin, daughter of Carolina Baldwin</a><br>
+<a href="images/CR_birth_MinnieJane_Allen.jpg" rel="lightbox"><img src="thumbnails/CR_birth_MinnieJane_Allen.jpg" alt="Birth record of Minnie Jane Allen, daughter of George Allen &amp; Ellen Gower" width="75" loading="lazy">Birth record of Minnie Jane Allen, daughter of George Allen &amp; Ellen Gower</a><br>
+<a href="images/CR_birth_Elizabeth-Baldwin-daughter-of-Caroline-Baldwin.jpg" rel="lightbox"><img src="thumbnails/CR_birth_Elizabeth-Baldwin-daughter-of-Caroline-Baldwin.jpg" alt="Birth record of Elizabeth Baldwin daughter of Caroline Baldwin" width="75" loading="lazy">Birth record of Elizabeth Baldwin daughter of Caroline Baldwin</a><br>
+<a href="images/CR_Birth-record-of-Ellen-Allen-daughter-of-Job-Allen-and-Mary-Ann-Sharp.jpg" rel="lightbox"><img src="thumbnails/CR_birth_Elizabeth-Baldwin-daughter-of-Caroline-Baldwin.jpg" alt="Birth record of Ellen Allen daughter of Job Allen and Mary Ann Sharp" width="75" loading="lazy">Birth record of Ellen Allen daughter of Job Allen and Mary Ann Sharp</a><br>
+<a href="images/CR_Birth-record-of-Louisa-Baldwin-daughter-of-Henry-Baldwin-and-Jane-Mercer.jpg" rel="lightbox"><img src="thumbnails/CR_birth_Elizabeth-Baldwin-daughter-of-Caroline-Baldwin.jpg" alt="Birth record of Louisa Baldwin daughter of Henry Baldwin and Jane Mercer" width="75" loading="lazy">Birth record of Louisa Baldwin daughter of Henry Baldwin and Jane Mercer</a><br>
+<a href="images/Birth-record-of-Rosa-Allen-daughter-of-Thomas-Adams-and-Ann-Allen.jpg" rel="lightbox"><img src="thumbnails/Birth-record-of-Rosa-Allen-daughter-of-Thomas-Adams-and-Ann-Allen.jpg" alt="Birth record of Rosa Allen daughter of Thomas Adams and Ann Allen" width="75" loading="lazy">Birth record of Rosa Allen daughter of Thomas Adams and Ann Allen</a><br>
+<a href="images/Birth-record-of-William-Allen-son-of-Job-Allen-and-Mary-Ann-Sharp.jpg" rel="lightbox"><img src="thumbnails/Birth-record-of-William-Allen-son-of-Job-Allen-and-Mary-Ann-Sharp.jpg" alt="Birth record of William Allen son of Job Allen and Mary Ann Sharp" width="75" loading="lazy">Birth record of William Allen son of Job Allen and Mary Ann Sharp</a><br>
 <h2>Marriage Certificates</h2>
-<a href="images/CR_marriage_allen_baldwin.jpg" rel="prettyPhoto[pp_gal]"><img src="thumbnails/CR_marriage_allen_baldwin.jpg" alt="Marriage record of William Allen and Eliza Baldwin" width="75">Marriage record of William Allen and Eliza Baldwin</a><br />
-<a href="images/Marriage-record-of-Allen-Allen-and-Ann-Deborah-Panghorn.jpg" rel="prettyPhoto[pp_gal]"><img src="thumbnails/Marriage-record-of-Allen-Allen-and-Ann-Deborah-Panghorn.jpg" alt="Marriage record of David Allen and Ann Deborah Panghorn" width="75">Marriage record of David Allen and Ann Deborah Panghorn</a><br />
-<a href="images/Marriage-record-of-Arthur-Allen-and-Eliza-Jane-Mortlock.jpg" rel="prettyPhoto[pp_gal]"><img src="thumbnails/Marriage-record-of-Arthur-Allen-and-Eliza-Jane-Mortlock.jpg" alt="Marriage record of Arthur Allen and Eliza Jane Mortlock" width="75">Marriage record of Arthur Allen and Eliza Jane Mortlock</a><br />
-<a href="images/Marriage-record-of-Henry-Baldwin-and-Jane-Mercer.jpg" rel="prettyPhoto[pp_gal]"><img src="thumbnails/Marriage-record-of-Henry-Baldwin-and-Jane-Mercer.jpg" alt="Marriage record of Henry Baldwin and Jane Mercer" width="75">Marriage record of Henry Baldwin and Jane Mercer</a><br />
-<a href="images/Marriage-record-of-James-Baldwin-and-Mary-Bull.jpg" rel="prettyPhoto[pp_gal]"><img src="thumbnails/Marriage-record-of-James-Baldwin-and-Mary-Bull.jpg" alt="Marriage record of James Baldwin and Mary Bull" width="75">Marriage record of James Baldwin and Mary Bull</a><br />
-<a href="images/Marriage-record-of-Job-Allen-and-Mary-Ann-Sharp.jpg" rel="prettyPhoto[pp_gal]"><img src="thumbnails/Marriage-record-of-Job-Allen-and-Mary-Ann-Sharp.jpg" alt="Marriage record of Job Allen and Mary Ann Sharp" width="75">Marriage record of Job Allen and Mary Ann Sharp</a><br />
-<a href="images/Marriage-record-of-Thomas-Adams-and-Ann-Allen.jpg" rel="prettyPhoto[pp_gal]"><img src="thumbnails/Marriage-record-of-Thomas-Adams-and-Ann-Allen.jpg" alt="Marriage record of Thomas Adams and Ann Allen" width="75">Marriage record of Thomas Adams and Ann Allen</a><br />
-<a href="images/Marriage-record-of-Thomas-Richard-Kirby-and-Lucy-Allen.jpg" rel="prettyPhoto[pp_gal]"><img src="thumbnails/Marriage-record-of-Thomas-Richard-Kirby-and-Lucy-Allen.jpg" alt="Marriage record of Thomas Richard Kirby and Lucy Allen" width="75">Marriage record of Thomas Richard Kirby and Lucy Allen</a><br />
-
+<a href="images/CR_marriage_allen_baldwin.jpg" rel="lightbox"><img src="thumbnails/CR_marriage_allen_baldwin.jpg" alt="Marriage record of William Allen and Eliza Baldwin" width="75" loading="lazy">Marriage record of William Allen and Eliza Baldwin</a><br>
+<a href="images/Marriage-record-of-Allen-Allen-and-Ann-Deborah-Panghorn.jpg" rel="lightbox"><img src="thumbnails/Marriage-record-of-Allen-Allen-and-Ann-Deborah-Panghorn.jpg" alt="Marriage record of David Allen and Ann Deborah Panghorn" width="75" loading="lazy">Marriage record of David Allen and Ann Deborah Panghorn</a><br>
+<a href="images/Marriage-record-of-Arthur-Allen-and-Eliza-Jane-Mortlock.jpg" rel="lightbox"><img src="thumbnails/Marriage-record-of-Arthur-Allen-and-Eliza-Jane-Mortlock.jpg" alt="Marriage record of Arthur Allen and Eliza Jane Mortlock" width="75" loading="lazy">Marriage record of Arthur Allen and Eliza Jane Mortlock</a><br>
+<a href="images/Marriage-record-of-Henry-Baldwin-and-Jane-Mercer.jpg" rel="lightbox"><img src="thumbnails/Marriage-record-of-Henry-Baldwin-and-Jane-Mercer.jpg" alt="Marriage record of Henry Baldwin and Jane Mercer" width="75" loading="lazy">Marriage record of Henry Baldwin and Jane Mercer</a><br>
+<a href="images/Marriage-record-of-James-Baldwin-and-Mary-Bull.jpg" rel="lightbox"><img src="thumbnails/Marriage-record-of-James-Baldwin-and-Mary-Bull.jpg" alt="Marriage record of James Baldwin and Mary Bull" width="75" loading="lazy">Marriage record of James Baldwin and Mary Bull</a><br>
+<a href="images/Marriage-record-of-Job-Allen-and-Mary-Ann-Sharp.jpg" rel="lightbox"><img src="thumbnails/Marriage-record-of-Job-Allen-and-Mary-Ann-Sharp.jpg" alt="Marriage record of Job Allen and Mary Ann Sharp" width="75" loading="lazy">Marriage record of Job Allen and Mary Ann Sharp</a><br>
+<a href="images/Marriage-record-of-Thomas-Adams-and-Ann-Allen.jpg" rel="lightbox"><img src="thumbnails/Marriage-record-of-Thomas-Adams-and-Ann-Allen.jpg" alt="Marriage record of Thomas Adams and Ann Allen" width="75" loading="lazy">Marriage record of Thomas Adams and Ann Allen</a><br>
+<a href="images/Marriage-record-of-Thomas-Richard-Kirby-and-Lucy-Allen.jpg" rel="lightbox"><img src="thumbnails/Marriage-record-of-Thomas-Richard-Kirby-and-Lucy-Allen.jpg" alt="Marriage record of Thomas Richard Kirby and Lucy Allen" width="75" loading="lazy">Marriage record of Thomas Richard Kirby and Lucy Allen</a><br>
 <h2>Death Certificates</h2>
-<a href="images/CR_death_Fanny_Baldwin.jpg" rel="prettyPhoto[pp_gal]"><img src="thumbnails/CR_death_Fanny_Baldwin.jpg" alt="Death record of Fanny Rolfe Baldwin, wife of Matthew Baldwin" width="75">Death record of Fanny Rolfe Baldwin, wife of Matthew Baldwin</a><br />
-<a href="images/CR_death_Matthew_Baldwin.jpg" rel="prettyPhoto[pp_gal]"><img src="thumbnails/CR_death_Matthew_Baldwin.jpg" alt="Death record of Matthew Baldwin, husband of Fanny Baldwin" width="75">Death record of Matthew Baldwin, husband of Fanny Baldwin</a><br />
-<a href="images/CR_death_RebeccaMitchell_Rolfe.jpg" rel="prettyPhoto[pp_gal]"><img src="thumbnails/CR_death_RebeccaMitchell_Rolfe.jpg" alt="Death record of Rebecca Mitchell Rolfe, wife of Charles Rolfe" width="75">Death record of Rebecca Mitchell Rolfe, wife of Charles Rolfe</a><br />
-<a href="images/Death-record-of-Charles-Rolfe-son-of-Thomas-Rolfe-and-Elizabeth-Putnam.jpg" rel="prettyPhoto[pp_gal]"><img src="thumbnails/Death-record-of-Charles-Rolfe-son-of-Thomas-Rolfe-and-Elizabeth-Putnam.jpg" alt="Death record of Charles Rolfe son of Thomas Rolfe and Elizabeth Putnam" width="75">Death record of Charles Rolfe son of Thomas Rolfe and Elizabeth Putnam</a><br />
-<a href="images/Death-record-of-Eliza-Baldwin-wife-of-(1)-William-Allen-(2)-William-Stevens.jpg" rel="prettyPhoto[pp_gal]"><img src="thumbnails/Death-record-of-Eliza-Baldwin-wife-of-(1)-William-Allen-(2)-William-Stevens.jpg" alt="Death record of Eliza Baldwin wife of (1)William Allen (2)William Stevens" width="75">Death record of Eliza Baldwin wife of (1)William Allen (2)William Stevens</a><br />
-<a href="images/Death-record-of-Ellen-Allen-daughter-of-William-Allen-and-Eliza-Baldwin.jpg" rel="prettyPhoto[pp_gal]"><img src="thumbnails/Death-record-of-Ellen-Allen-daughter-of-William-Allen-and-Eliza-Baldwin.jpg" alt="Death record of Ellen Allen daughter of William Allen and Eliza Baldwin" width="75">Death record of Ellen Allen daughter of William Allen and Eliza Baldwin</a><br />
-<a href="images/Death-record-of-Henry-Baldwin-son-of-Matthew-Baldwin-and-Fanny-Rolfe.jpg" rel="prettyPhoto[pp_gal]"><img src="thumbnails/Death-record-of-Henry-Baldwin-son-of-Matthew-Baldwin-and-Fanny-Rolfe.jpg" alt="Death record of Henry Baldwin son of Matthew Baldwin and Fanny Rolfe" width="75">Death record of Henry Baldwin son of Matthew Baldwin and Fanny Rolfe</a><br />
-<a href="images/Death-record-of-Jane-Mercer-Baldwin-wife-of-Henry-Baldwin.jpg" rel="prettyPhoto[pp_gal]"><img src="thumbnails/Death-record-of-Jane-Mercer-Baldwin-wife-of-Henry-Baldwin.jpg" alt="Death record of Jane Mercer Baldwin wife of Henry Baldwin" width="75">Death record of Jane Mercer Baldwin wife of Henry Baldwin</a><br />
+<a href="images/CR_death_Fanny_Baldwin.jpg" rel="lightbox"><img src="thumbnails/CR_death_Fanny_Baldwin.jpg" alt="Death record of Fanny Rolfe Baldwin, wife of Matthew Baldwin" width="75" loading="lazy">Death record of Fanny Rolfe Baldwin, wife of Matthew Baldwin</a><br>
+<a href="images/CR_death_Matthew_Baldwin.jpg" rel="lightbox"><img src="thumbnails/CR_death_Matthew_Baldwin.jpg" alt="Death record of Matthew Baldwin, husband of Fanny Baldwin" width="75" loading="lazy">Death record of Matthew Baldwin, husband of Fanny Baldwin</a><br>
+<a href="images/CR_death_RebeccaMitchell_Rolfe.jpg" rel="lightbox"><img src="thumbnails/CR_death_RebeccaMitchell_Rolfe.jpg" alt="Death record of Rebecca Mitchell Rolfe, wife of Charles Rolfe" width="75" loading="lazy">Death record of Rebecca Mitchell Rolfe, wife of Charles Rolfe</a><br>
+<a href="images/Death-record-of-Charles-Rolfe-son-of-Thomas-Rolfe-and-Elizabeth-Putnam.jpg" rel="lightbox"><img src="thumbnails/Death-record-of-Charles-Rolfe-son-of-Thomas-Rolfe-and-Elizabeth-Putnam.jpg" alt="Death record of Charles Rolfe son of Thomas Rolfe and Elizabeth Putnam" width="75" loading="lazy">Death record of Charles Rolfe son of Thomas Rolfe and Elizabeth Putnam</a><br>
+<a href="images/Death-record-of-Eliza-Baldwin-wife-of-(1)-William-Allen-(2)-William-Stevens.jpg" rel="lightbox"><img src="thumbnails/Death-record-of-Eliza-Baldwin-wife-of-(1)-William-Allen-(2)-William-Stevens.jpg" alt="Death record of Eliza Baldwin wife of (1)William Allen (2)William Stevens" width="75" loading="lazy">Death record of Eliza Baldwin wife of (1)William Allen (2)William Stevens</a><br>
+<a href="images/Death-record-of-Ellen-Allen-daughter-of-William-Allen-and-Eliza-Baldwin.jpg" rel="lightbox"><img src="thumbnails/Death-record-of-Ellen-Allen-daughter-of-William-Allen-and-Eliza-Baldwin.jpg" alt="Death record of Ellen Allen daughter of William Allen and Eliza Baldwin" width="75" loading="lazy">Death record of Ellen Allen daughter of William Allen and Eliza Baldwin</a><br>
+<a href="images/Death-record-of-Henry-Baldwin-son-of-Matthew-Baldwin-and-Fanny-Rolfe.jpg" rel="lightbox"><img src="thumbnails/Death-record-of-Henry-Baldwin-son-of-Matthew-Baldwin-and-Fanny-Rolfe.jpg" alt="Death record of Henry Baldwin son of Matthew Baldwin and Fanny Rolfe" width="75" loading="lazy">Death record of Henry Baldwin son of Matthew Baldwin and Fanny Rolfe</a><br>
+<a href="images/Death-record-of-Jane-Mercer-Baldwin-wife-of-Henry-Baldwin.jpg" rel="lightbox"><img src="thumbnails/Death-record-of-Jane-Mercer-Baldwin-wife-of-Henry-Baldwin.jpg" alt="Death record of Jane Mercer Baldwin wife of Henry Baldwin" width="75" loading="lazy">Death record of Jane Mercer Baldwin wife of Henry Baldwin</a><br>
+</main>
+<footer class="site-footer"><p>JansTree &middot; Isaacs and Allen family genealogy</p></footer>
+</body>
+</html>
