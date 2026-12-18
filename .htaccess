@@ -1,5 +1,10 @@
 DirectoryIndex index.htm index.html
 
+# Send www.janstree.com to janstree.com so search engines see one site.
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\.janstree\.com$ [NC]
+RewriteRule ^(.*)$ https://janstree.com/$1 [R=301,L]
+
 # No folder listings anywhere on the site.
 Options -Indexes
 
