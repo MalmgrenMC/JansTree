@@ -148,8 +148,47 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 2em 0; }
   list-style: none;
   display: flex;
   gap: 0 1.75rem;
-  overflow-x: auto;          /* on phones the menu scrolls sideways */
+  overflow-x: auto;
   scrollbar-width: none;
+}
+
+/* The section menu sits in a <details> element: on phones it is a "Sections" button that
+   opens a list; on wider screens the button is hidden and the menu is always shown. */
+.section-menu > summary {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  cursor: pointer;
+  list-style: none;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #000;
+}
+.section-menu > summary::-webkit-details-marker { display: none; }
+.section-menu > summary::before { content: "\2630"; font-size: 1.15rem; line-height: 1; }  /* ☰ */
+.section-menu > summary .current { font-weight: 500; }
+.section-menu > summary .current::before { content: "\00b7"; margin-right: 0.5rem; }   /* · */
+.section-menu > summary::after {
+  content: "";
+  margin-left: auto;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-right: 2px solid #000;
+  border-bottom: 2px solid #000;
+  transform: rotate(45deg) translateY(-2px);
+  transition: transform 0.15s ease;
+}
+.section-menu[open] > summary::after { transform: rotate(-135deg) translateY(-2px); }
+
+
+/* Wide screens: hide the button and always show the menu. Browsers too old to support this
+   simply keep the button, which still works. */
+@supports selector(::details-content) {
+  @media (min-width: 48rem) {
+    .section-menu > summary { display: none; }
+    .section-menu::details-content { content-visibility: visible; display: contents; }
+  }
 }
 .section-nav a {
   display: block;
@@ -163,6 +202,19 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 2em 0; }
 }
 .section-nav a:hover { border-bottom-color: rgba(0, 0, 0, 0.3); color: #000; }
 .section-nav a[aria-current] { border-bottom-color: var(--subnav-current); font-weight: 700; }
+
+/* Phones: the opened Sections menu is a vertical list. */
+@media (max-width: 47.99rem) {
+  .section-nav ul { flex-direction: column; gap: 0; padding-bottom: 0.5rem; }
+  .section-nav a {
+    padding: 0.7rem 0.75rem;
+    border-bottom: 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.12);
+    border-left: 4px solid transparent;
+  }
+  .section-nav a:hover { border-left-color: rgba(0, 0, 0, 0.3); }
+  .section-nav a[aria-current] { border-left-color: var(--subnav-current); }
+}
 
 /* ---------- Page body ---------- */
 
