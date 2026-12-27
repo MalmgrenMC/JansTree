@@ -1,0 +1,10 @@
+// Cloudflare settings: publish this folder as a plain static site (no server code).
+{
+  "name": "janstree",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    // Unknown addresses show 404.html with a real 404 status.
+    "not_found_handling": "404-page"
+  }
+}

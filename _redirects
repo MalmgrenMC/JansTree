@@ -1,0 +1,17 @@
+# Cloudflare redirects: old address, new address, status (301 = permanent).
+
+# Section home pages used to be named index.htm.
+/index.htm /  301
+/isaacs/index.htm /isaacs/  301
+/isaacs/biographies/index.htm /isaacs/biographies/  301
+/isaacs/civilwar/index.htm /isaacs/civilwar/  301
+/isaacs/vitalrecords/index.htm /isaacs/vitalrecords/  301
+
+# The 404 page was renamed.
+/404.shtml /404  301
+
+# Old frame-based Allen sub-pages are now single gallery pages. ":page" matches one
+# path level only, so the photos in /allen/album/images/ etc. are not affected.
+/allen/album/:page /allen/album  301
+/allen/pictures/:page /allen/pictures  301
+/allen/documents/:page /allen/documents  301
