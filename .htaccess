@@ -1,4 +1,4 @@
-DirectoryIndex index.htm index.html
+DirectoryIndex index.html
 
 # Send www.janstree.com to janstree.com so search engines see one site.
 RewriteEngine On
@@ -10,6 +10,9 @@ Options -Indexes
 
 # Custom "page not found" page.
 ErrorDocument 404 /404.html
+
+# Old bookmarks: section home pages used to be named index.htm.
+RedirectMatch 301 ^/((isaacs/((biographies|civilwar|vitalrecords)/)?)?)index\.htm$ /$1
 
 # Old bookmarks: the frame-based Allen album, pictures and documents sub-pages
 # are now single gallery pages, and the 404 page was renamed.
